@@ -1,0 +1,59 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cumple de Oso</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/style.css" />
+</head>
+<body>
+  <section class="intro" id="intro">
+    <div class="devil-trigger-storm" aria-hidden="true">
+      <canvas class="storm-canvas" id="stormCanvas"></canvas>
+    </div>
+    <div class="intro-panel">
+      <p class="intro-kicker">Bloody Birthday Ritual</p>
+      <h1>OSO</h1>
+      <p>Presiona y abre la tarjeta. Música y confeti arrancan al instante.</p>
+      <button class="open-btn" id="openCard">Open The Party</button>
+    </div>
+  </section>
+
+  <main class="card" aria-label="Tarjeta de cumpleaños para Oso">
+    <p class="sigil-row" aria-hidden="true">† Devil Hunter Crew †</p>
+    <span class="tag">Happy Birthday Oso</span>
+    <h1 class="main-title">Pinche Oso, hoy se celebra a lo grande</h1>
+    <p class="lead">
+      Pues desearte un feliz cumpleaños, gracias por existir, wey; eres mi mejor amigo de la carrera, jajajaja.
+      Un abrazo enorme.
+    </p>
+
+    <div class="actions">
+      <button class="btn-primary" id="celebrate">Lanzar confeti</button>
+      <button class="btn-secondary" id="toggleMessage">Mostrar dedicatoria</button>
+    </div>
+
+    <div class="message" id="message">
+      Oso: gracias por cada risa, por el aguante en la carrera y por ser un amigo tan chingón. Te quiero un chingo.
+    </div>
+
+    <section class="grid" aria-label="Casillas para fotos">
+      <article class="photo-slot" data-photo="foto1.jpg"></article>
+      <article class="photo-slot" data-photo="foto2.jpg"></article>
+      <article class="photo-slot" data-photo="foto3.jpg"></article>
+    </section>
+    <p class="quote-line">Party's crazy, let's rock.</p>
+  </main>
+  <audio id="bgMusic" preload="auto" loop hidden>
+    <source src="audio.mpeg" type="audio/mpeg">
+    <source src="audio.mp3" type="audio/mpeg">
+    <source src="audio" type="audio/mpeg">
+    Tu navegador no soporta audio.
+  </audio>
+
+  <script src="static/js/main.js"></script>
+</body>
+</html>
